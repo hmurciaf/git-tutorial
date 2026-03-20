@@ -13,6 +13,9 @@ Para configurar el repositorio remoto donde vamos a publicar:
   
 Añadir un nuevo remoto:  
    git remote add origin <url-del-repositorio>  
+  
+Para actualizar la URL de un repositorio existente:  
+   git remote set-url origin <NUEVA_URL_DEL_REPOSITORIO>  
    
 Verificar remotos configurados:  
 git remote -v
